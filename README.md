@@ -1,4 +1,8 @@
-# Gobble Run — A Turkey Escape
+# turkey-run-game-01
+
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/DynastyJ5/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/DynastyJ5/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A make.fun `turkey-run-game-01` entry by @dynasty: a complete, original turkey escape game
 that runs in a desktop browser from static files, with no network request.
@@ -8,11 +12,9 @@ fences, hay bales and pumpkins, slide under his carving knife, grab corn, pie an
 feathers, and reach the forest 1500 m away to escape. Every stumble lets the farmer gain;
 three hits and you are caught.
 
-## How to play
+## Run it
 
-Serve the game folder with any static server, then open it in a desktop browser:
-
-```
+```sh
 python3 -m http.server 8080 --directory game
 # open http://localhost:8080
 ```
@@ -40,3 +42,7 @@ Title screen, pause screen, and caught / escaped end screens with restart.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5pbajv8k&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
